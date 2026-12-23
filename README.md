@@ -36,11 +36,11 @@ TaskFlow provides a simple workspace for managing academic, personal, and profes
 
 ### Dashboard
 
-![TaskFlow Dashboard](screenshots/dashboard.webp)
+![TaskFlow Dashboard](screenshots/dashboard.png)
 
 ### Task Management
 
-![TaskFlow Task Management](screenshots/task-management.webp)
+![TaskFlow Task Management](screenshots/task-management.png)
 
 ## 🛠️ Technologies Used
 
