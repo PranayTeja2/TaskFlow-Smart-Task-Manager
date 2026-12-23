@@ -1,32 +1,36 @@
 # TaskFlow – Smart Task Manager
 
-A modern and responsive task management web application built using React.js to help users organize, prioritize, and track their daily activities efficiently.
-
-## 🚀 Live Demo
-
-🔗 Coming Soon
+<p align="center">
+  <img src="https://img.shields.io/badge/React-18-blue?logo=react" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript" />
+  <img src="https://img.shields.io/badge/CSS3-Styling-blue?logo=css3" />
+  <img src="https://img.shields.io/badge/Vite-Build_Tool-purple?logo=vite" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
 
 ## 📌 About the Project
 
-TaskFlow is a smart task management application designed to improve productivity and simplify daily task organization. Users can create tasks, assign categories, set priorities and due dates, and monitor their progress through an interactive dashboard.
+**TaskFlow – Smart Task Manager** is a modern and responsive task management web application developed using React.js.
 
-The application provides a clean and user-friendly interface that helps users manage their personal, academic, and professional activities in one place.
+It helps users organize their daily activities, manage deadlines, prioritize tasks, and track productivity through a clean and interactive dashboard.
+
+TaskFlow provides a simple workspace for managing academic, personal, and professional tasks efficiently.
 
 ## ✨ Features
 
 - 📊 Interactive productivity dashboard
-- ➕ Add new tasks with title and description
+- ➕ Create new tasks with title and description
 - ✏️ Edit existing tasks
 - 🗑️ Delete tasks
 - 📂 Categorize tasks into Study, Work, Personal, and Other
-- 🔥 Set task priorities: Low, Medium, and High
-- 📅 Assign due dates to tasks
+- 🔥 Set priorities: Low, Medium, and High
+- 📅 Assign due dates
 - ✅ Mark tasks as completed or pending
 - 🔍 Search tasks by keyword
 - 🎯 Filter tasks by All, Pending, and Completed
-- 📈 Track productivity with progress indicators
+- 📈 Track productivity using progress indicators
 - 💾 Save tasks using Local Storage
-- 📱 Responsive design for different screen sizes
+- 📱 Responsive user interface
 
 ## 🖥️ Screenshots
 
@@ -36,16 +40,18 @@ The application provides a clean and user-friendly interface that helps users ma
 
 ### Task Management
 
-![Task Management](screenshots/task-management.webp)
+![TaskFlow Task Management](screenshots/task-management.webp)
 
 ## 🛠️ Technologies Used
 
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Vite
-- Local Storage
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| HTML5 | Web structure |
+| CSS3 | Styling and responsive design |
+| Vite | Development and build tool |
+| Local Storage | Persistent task data |
 
 ## 📁 Project Structure
 
@@ -53,7 +59,6 @@ The application provides a clean and user-friendly interface that helps users ma
 TaskFlow-Smart-Task-Manager/
 │
 ├── public/
-│   └── assets/
 │
 ├── screenshots/
 │   ├── dashboard.webp
@@ -75,33 +80,33 @@ TaskFlow-Smart-Task-Manager/
 
 ## ⚙️ Installation and Setup
 
-Follow these steps to run TaskFlow locally.
-
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/PranayTeja2/TaskFlow-Smart-Task-Manager.git
 ```
 
-### 2. Navigate to the Project Folder
+### 2. Navigate to the project directory
 
 ```bash
 cd TaskFlow-Smart-Task-Manager
 ```
 
-### 3. Install Dependencies
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Start the Development Server
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in Browser
+### 5. Open the application
+
+Visit the local URL displayed in your terminal, usually:
 
 ```text
 http://localhost:5173/
@@ -109,30 +114,30 @@ http://localhost:5173/
 
 ## 🎯 Project Objectives
 
-- Improve daily task organization and productivity
-- Provide a simple and intuitive task management interface
-- Help users prioritize and track their activities
-- Demonstrate practical implementation of React.js concepts
-- Build a responsive web application with persistent local data storage
+- Simplify daily task management
+- Improve personal productivity and organization
+- Provide an intuitive task tracking interface
+- Demonstrate React.js application development
+- Implement persistent data storage using Local Storage
 
-## 📚 Learning Outcomes
+## 📚 Key Learning Outcomes
 
-- React components and state management
-- Handling user input and events
-- CRUD operations (Create, Read, Update, Delete)
-- Responsive UI development
-- Data persistence using Local Storage
-- Search and filtering functionality
-- Building and managing a project using Vite
-- GitHub repository management and deployment
+- React component-based development
+- State management and event handling
+- CRUD operations
+- Search and filtering implementation
+- Responsive web design
+- Local Storage integration
+- Modern frontend development using Vite
+- GitHub project management
 
 ## 🔮 Future Enhancements
 
-- User authentication and personalized dashboards
-- Cloud-based data synchronization
-- Notifications and task reminders
+- User authentication and personalized accounts
+- Cloud database integration
+- Task reminders and notifications
 - Calendar integration
-- AI-powered task prioritization
+- AI-based task prioritization
 - Productivity analytics and reports
 
 ## 👨‍💻 Author
@@ -142,12 +147,19 @@ http://localhost:5173/
 B.Sc. Computer Science with Cognitive Systems  
 GITAM Deemed to be University, Hyderabad
 
-- GitHub: [PranayTeja2](https://github.com/PranayTeja2)
-- LinkedIn: [Pranay Teja](https://www.linkedin.com/in/pranay-teja-bommagalla-a433883bb/)
-- Email: pranayxyz.001@gmail.com
+<p align="left">
+  <a href="https://github.com/PranayTeja2">
+    <img src="https://img.shields.io/badge/GitHub-PranayTeja2-black?logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/pranay-teja-bommagalla-a433883bb/">
+    <img src="https://img.shields.io/badge/LinkedIn-Pranay_Teja-blue?logo=linkedin" />
+  </a>
+</p>
+
+📧 Email: pranayxyz.001@gmail.com
 
 ---
 
-⭐ If you like this project, feel free to star the repository!
+⭐ If you like this project, consider giving it a star!
 
 **Built with ❤️ by Pranay Teja**
