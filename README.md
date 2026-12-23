@@ -32,14 +32,7 @@ TaskFlow provides a simple workspace for managing academic, personal, and profes
 - 💾 Save tasks using Local Storage
 - 📱 Responsive user interface
 
-## 📸 Screenshots
 
-### Dashboard
-![Dashboard](Screenshots/dashboard.png)
-
-### Task Management
-![Task Management](Screenshots/task%20management.png)
-## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
